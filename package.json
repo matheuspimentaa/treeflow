@@ -1,0 +1,43 @@
+{
+  "name": "treeflow",
+  "version": "0.1.0",
+  "description": "A fast cross-platform TUI for managing Git worktrees.",
+  "type": "module",
+  "bin": {
+    "treeflow": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "check": "npm run typecheck && npm test && npm run build",
+    "smoke:package": "npm pack --dry-run"
+  },
+  "keywords": [
+    "git",
+    "worktree",
+    "tui",
+    "cli",
+    "terminal"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@clack/prompts": "^0.11.0",
+    "fast-glob": "^3.3.3",
+    "minimatch": "^10.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.0"
+  }
+}
